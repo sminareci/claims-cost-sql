@@ -1,0 +1,53 @@
+Found 7 queries
+
+=== Q1 ===  1 rows -> outputs/tables/q1.csv
+   n_rows  n_hospitals  n_apc_codes  total_beneficiaries  total_services  est_total_medicare_payment  est_total_submitted_charges
+0    2724           84           65             112560.0        123016.0                 430267470.0                 3.355865e+09
+
+=== Q2 ===  10 rows -> outputs/tables/q2.csv
+   APC_Cd                               APC_Desc  n_hospitals  total_beneficiaries  total_services  est_total_medicare_payment  avg_payment_per_service
+0    5115     Level 5 Musculoskeletal Procedures           45               6645.0          6888.0                  62543313.0                  9071.21
+1    8011     Comprehensive Observation Services           80              22483.0         24422.0                  39414391.0                  1594.02
+2    5213  Level 3 Electrophysiologic Procedures           17               1966.0          2012.0                  33991395.0                 16776.54
+3    5193        Level 3 Endovascular Procedures           35               3669.0          3986.0                  29658952.0                  7369.42
+4    5232     Level 2 ICD and Similar Procedures           18                906.0           906.0                  24643902.0                 26990.93
+
+=== Q3 ===  10 rows -> outputs/tables/q3.csv
+                                  hospital       city  total_services  n_apc_codes  est_total_medicare_payment
+0     Vanderbilt University Medical Center  Nashville         10504.0           59                  39343554.0
+1  Jackson-Madison County General Hospital    Jackson          8141.0           44                  27628400.0
+2                Baptist Memorial Hospital    Memphis          6232.0           48                  27321920.0
+3           Methodist Hospitals Of Memphis    Memphis          7580.0           49                  27078211.0
+4          Ascension Saint Thomas Hospital  Nashville          5268.0           40                  26620987.0
+
+=== Q4 ===  10 rows -> outputs/tables/q4.csv
+                                  hospital         city  avg_submitted_charge  avg_medicare_allowed  payment_to_charge_ratio
+0                Cumberland Medical Center   Crossville               8269.20               3321.39                    0.402
+1       Cookeville Regional Medical Center   Cookeville              19036.01               5980.73                    0.314
+2  Jackson-Madison County General Hospital      Jackson              20346.38               6379.84                    0.314
+3                   Leconte Medical Center  Sevierville               8808.13               2633.89                    0.299
+4                     Roane Medical Center     Harriman               8895.76               2508.80                    0.282
+
+=== Q5 ===  179 rows -> outputs/tables/q5.csv
+       city  APC_Cd                                  APC_Desc  est_total_medicare_payment  rk
+0    Athens    8011        Comprehensive Observation Services                    236631.0   1
+1    Athens    5114        Level 4 Musculoskeletal Procedures                     72856.0   2
+2    Athens    5361  Level 1 Laparoscopy and Related Services                     69277.0   3
+3  Bartlett    5115        Level 5 Musculoskeletal Procedures                   1439953.0   1
+4  Bartlett    8011        Comprehensive Observation Services                    386522.0   2
+
+=== Q6 ===  3 rows -> outputs/tables/q6.csv
+            area_type  n_hospitals  n_rows  avg_payment_per_service  est_total_medicare_payment
+0        Metropolitan           43    1114                  4437.24                 382970239.0
+1        Micropolitan           20     306                  2997.69                  42355531.0
+2  Small town / rural           18      62                  1917.64                   4941700.0
+
+=== Q7 ===  10 rows -> outputs/tables/q7.csv
+   APC_Cd                                                 APC_Desc  total_services  total_outlier_services  outlier_share
+0    5504  Level 4 Extraocular, Repair, and Plastic Eye Procedures           112.0                    21.0         0.1875
+1    5165                                   Level 5 ENT Procedures           735.0                   137.0         0.1864
+2    5212                    Level 2 Electrophysiologic Procedures           100.0                    15.0         0.1500
+3    5416                           Level 6 Gynecologic Procedures           233.0                    22.0         0.0944
+4    5224                 Level 4 Pacemaker and Similar Procedures           199.0                    16.0         0.0804
+
+Done. Check outputs/tables/ for results.

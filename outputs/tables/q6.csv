@@ -1,0 +1,4 @@
+area_type,n_hospitals,n_rows,avg_payment_per_service,est_total_medicare_payment
+Metropolitan,43,1114,4437.24,382970239.0
+Micropolitan,20,306,2997.69,42355531.0
+Small town / rural,18,62,1917.64,4941700.0

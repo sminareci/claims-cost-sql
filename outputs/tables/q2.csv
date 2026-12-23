@@ -1,0 +1,11 @@
+APC_Cd,APC_Desc,n_hospitals,total_beneficiaries,total_services,est_total_medicare_payment,avg_payment_per_service
+5115,Level 5 Musculoskeletal Procedures,45,6645.0,6888.0,62543313.0,9071.21
+8011,Comprehensive Observation Services,80,22483.0,24422.0,39414391.0,1594.02
+5213,Level 3 Electrophysiologic Procedures,17,1966.0,2012.0,33991395.0,16776.54
+5193,Level 3 Endovascular Procedures,35,3669.0,3986.0,29658952.0,7369.42
+5232,Level 2 ICD and Similar Procedures,18,906.0,906.0,24643902.0,26990.93
+5114,Level 4 Musculoskeletal Procedures,56,4704.0,4825.0,20112273.0,4139.47
+5194,Level 4 Endovascular Procedures,25,1238.0,1438.0,16851337.0,12042.2
+5361,Level 1 Laparoscopy and Related Services,64,4412.0,4484.0,15090602.0,3326.01
+5191,Level 1 Endovascular Procedures,42,8559.0,8611.0,15035552.0,1742.14
+5223,Level 3 Pacemaker and Similar Procedures,30,1895.0,1895.0,14804536.0,7745.33

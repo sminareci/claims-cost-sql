@@ -1,0 +1,180 @@
+city,APC_Cd,APC_Desc,est_total_medicare_payment,rk
+Athens,8011,Comprehensive Observation Services,236631.0,1
+Athens,5114,Level 4 Musculoskeletal Procedures,72856.0,2
+Athens,5361,Level 1 Laparoscopy and Related Services,69277.0,3
+Bartlett,5115,Level 5 Musculoskeletal Procedures,1439953.0,1
+Bartlett,8011,Comprehensive Observation Services,386522.0,2
+Bartlett,5193,Level 3 Endovascular Procedures,347513.0,3
+Bristol,5115,Level 5 Musculoskeletal Procedures,1728576.0,1
+Bristol,5114,Level 4 Musculoskeletal Procedures,522818.0,2
+Bristol,5193,Level 3 Endovascular Procedures,463769.0,3
+Chattanooga,5115,Level 5 Musculoskeletal Procedures,7104391.0,1
+Chattanooga,5213,Level 3 Electrophysiologic Procedures,3740425.0,2
+Chattanooga,5232,Level 2 ICD and Similar Procedures,3537505.0,3
+Clarksville,5193,Level 3 Endovascular Procedures,882242.0,1
+Clarksville,8011,Comprehensive Observation Services,716874.0,2
+Clarksville,5115,Level 5 Musculoskeletal Procedures,541189.0,3
+Cleveland,5115,Level 5 Musculoskeletal Procedures,1016471.0,1
+Cleveland,8011,Comprehensive Observation Services,488883.0,2
+Cleveland,5114,Level 4 Musculoskeletal Procedures,382163.0,3
+Columbia,5115,Level 5 Musculoskeletal Procedures,1134998.0,1
+Columbia,8011,Comprehensive Observation Services,626780.0,2
+Columbia,5491,Level 1 Intraocular Procedures,518029.0,3
+Cookeville,5115,Level 5 Musculoskeletal Procedures,1494191.0,1
+Cookeville,8011,Comprehensive Observation Services,1476806.0,2
+Cookeville,5193,Level 3 Endovascular Procedures,1232760.0,3
+Covington,8011,Comprehensive Observation Services,425774.0,1
+Covington,5073,Level 3 Excision/ Biopsy/ Incision and Drainage,127309.0,2
+Covington,5182,Level 2 Vascular Procedures,80441.0,3
+Crossville,8011,Comprehensive Observation Services,238286.0,1
+Crossville,5115,Level 5 Musculoskeletal Procedures,230181.0,2
+Crossville,5114,Level 4 Musculoskeletal Procedures,184837.0,3
+Dickson,5491,Level 1 Intraocular Procedures,374523.0,1
+Dickson,8011,Comprehensive Observation Services,271903.0,2
+Dickson,5115,Level 5 Musculoskeletal Procedures,230460.0,3
+Dyersburg,8011,Comprehensive Observation Services,351616.0,1
+Dyersburg,5374,Level 4 Urology and Related Services,165531.0,2
+Dyersburg,5361,Level 1 Laparoscopy and Related Services,138960.0,3
+Elizabethton,8011,Comprehensive Observation Services,154930.0,1
+Elizabethton,5361,Level 1 Laparoscopy and Related Services,53216.0,2
+Elizabethton,5092,Level 2 Breast/Lymphatic Surgery and Related Procedures,39534.0,3
+Erwin,8011,Comprehensive Observation Services,48821.0,1
+Fayetteville,8011,Comprehensive Observation Services,187961.0,1
+Fayetteville,5361,Level 1 Laparoscopy and Related Services,43450.0,2
+Fayetteville,5113,Level 3 Musculoskeletal Procedures,20702.0,3
+Franklin,5115,Level 5 Musculoskeletal Procedures,2401291.0,1
+Franklin,5114,Level 4 Musculoskeletal Procedures,831975.0,2
+Franklin,8011,Comprehensive Observation Services,578813.0,3
+Gallatin,8011,Comprehensive Observation Services,658351.0,1
+Gallatin,5115,Level 5 Musculoskeletal Procedures,183537.0,2
+Gallatin,5375,Level 5 Urology and Related Services,146901.0,3
+Greeneville,5491,Level 1 Intraocular Procedures,229964.0,1
+Greeneville,8011,Comprehensive Observation Services,217106.0,2
+Greeneville,5376,Level 6 Urology and Related Services,166947.0,3
+Harriman,8011,Comprehensive Observation Services,262939.0,1
+Harriman,5491,Level 1 Intraocular Procedures,93315.0,2
+Harriman,5361,Level 1 Laparoscopy and Related Services,73379.0,3
+Hendersonville,5115,Level 5 Musculoskeletal Procedures,1292080.0,1
+Hendersonville,5232,Level 2 ICD and Similar Procedures,283780.0,2
+Hendersonville,5193,Level 3 Endovascular Procedures,262570.0,3
+Hermitage,8011,Comprehensive Observation Services,772671.0,1
+Hermitage,5115,Level 5 Musculoskeletal Procedures,641708.0,2
+Hermitage,5464,Level 4 Neurostimulator and Related Procedures,611125.0,3
+Huntingdon,8011,Comprehensive Observation Services,235048.0,1
+Huntingdon,5491,Level 1 Intraocular Procedures,89271.0,2
+Huntingdon,5113,Level 3 Musculoskeletal Procedures,24554.0,3
+Jackson,5193,Level 3 Endovascular Procedures,3139635.0,1
+Jackson,8011,Comprehensive Observation Services,2155265.0,2
+Jackson,5115,Level 5 Musculoskeletal Procedures,2103318.0,3
+Jefferson City,5115,Level 5 Musculoskeletal Procedures,363682.0,1
+Jefferson City,8011,Comprehensive Observation Services,340191.0,2
+Jefferson City,5491,Level 1 Intraocular Procedures,158326.0,3
+Jellico,8011,Comprehensive Observation Services,40367.0,1
+Johnson City,5193,Level 3 Endovascular Procedures,1232119.0,1
+Johnson City,5232,Level 2 ICD and Similar Procedures,1158249.0,2
+Johnson City,5194,Level 4 Endovascular Procedures,1087482.0,3
+Kingsport,5115,Level 5 Musculoskeletal Procedures,1779229.0,1
+Kingsport,5232,Level 2 ICD and Similar Procedures,1569559.0,2
+Kingsport,5213,Level 3 Electrophysiologic Procedures,1354272.0,3
+Knoxville,5115,Level 5 Musculoskeletal Procedures,8505837.0,1
+Knoxville,8011,Comprehensive Observation Services,3019334.0,2
+Knoxville,5193,Level 3 Endovascular Procedures,2683598.0,3
+La Follette,8011,Comprehensive Observation Services,145595.0,1
+La Follette,5302,Level 2 Upper GI Procedures,13064.0,2
+Lawrenceburg,8011,Comprehensive Observation Services,276950.0,1
+Lawrenceburg,5491,Level 1 Intraocular Procedures,140997.0,2
+Lawrenceburg,5114,Level 4 Musculoskeletal Procedures,89688.0,3
+Lebanon,8011,Comprehensive Observation Services,278248.0,1
+Lebanon,5115,Level 5 Musculoskeletal Procedures,230075.0,2
+Lebanon,5491,Level 1 Intraocular Procedures,220465.0,3
+Lenoir City,8011,Comprehensive Observation Services,209169.0,1
+Lenoir City,5361,Level 1 Laparoscopy and Related Services,59920.0,2
+Lenoir City,5491,Level 1 Intraocular Procedures,53823.0,3
+Lexington,8011,Comprehensive Observation Services,234384.0,1
+Lexington,5491,Level 1 Intraocular Procedures,217897.0,2
+Linden,8011,Comprehensive Observation Services,49605.0,1
+Livingston,8011,Comprehensive Observation Services,262370.0,1
+Livingston,5114,Level 4 Musculoskeletal Procedures,47987.0,2
+Livingston,5073,Level 3 Excision/ Biopsy/ Incision and Drainage,43756.0,3
+Manchester,8011,Comprehensive Observation Services,138802.0,1
+Manchester,5361,Level 1 Laparoscopy and Related Services,60925.0,2
+Manchester,5113,Level 3 Musculoskeletal Procedures,30369.0,3
+Martin,8011,Comprehensive Observation Services,227729.0,1
+Martin,5361,Level 1 Laparoscopy and Related Services,40972.0,2
+Martin,5302,Level 2 Upper GI Procedures,25990.0,3
+Maryville,5115,Level 5 Musculoskeletal Procedures,1174489.0,1
+Maryville,8011,Comprehensive Observation Services,563268.0,2
+Maryville,5114,Level 4 Musculoskeletal Procedures,516614.0,3
+Mcminnville,8011,Comprehensive Observation Services,373863.0,1
+Mcminnville,5491,Level 1 Intraocular Procedures,317773.0,2
+Mcminnville,5115,Level 5 Musculoskeletal Procedures,160026.0,3
+Memphis,5213,Level 3 Electrophysiologic Procedures,6636430.0,1
+Memphis,8011,Comprehensive Observation Services,6290852.0,2
+Memphis,5232,Level 2 ICD and Similar Procedures,5908717.0,3
+Milan,8011,Comprehensive Observation Services,129345.0,1
+Milan,5302,Level 2 Upper GI Procedures,57182.0,2
+Milan,5361,Level 1 Laparoscopy and Related Services,53344.0,3
+Morristown,5491,Level 1 Intraocular Procedures,572422.0,1
+Morristown,8011,Comprehensive Observation Services,441875.0,2
+Morristown,5232,Level 2 ICD and Similar Procedures,288731.0,3
+Murfreesboro,5115,Level 5 Musculoskeletal Procedures,3050145.0,1
+Murfreesboro,8011,Comprehensive Observation Services,1430474.0,2
+Murfreesboro,5193,Level 3 Endovascular Procedures,509617.0,3
+Nashville,5213,Level 3 Electrophysiologic Procedures,16946876.0,1
+Nashville,5115,Level 5 Musculoskeletal Procedures,13818544.0,2
+Nashville,5232,Level 2 ICD and Similar Procedures,6721704.0,3
+Newport,8011,Comprehensive Observation Services,202476.0,1
+Newport,5491,Level 1 Intraocular Procedures,64990.0,2
+Newport,5361,Level 1 Laparoscopy and Related Services,51099.0,3
+Oak Ridge,5115,Level 5 Musculoskeletal Procedures,756387.0,1
+Oak Ridge,5114,Level 4 Musculoskeletal Procedures,572798.0,2
+Oak Ridge,8011,Comprehensive Observation Services,299334.0,3
+Oneida,8011,Comprehensive Observation Services,77726.0,1
+Paris,5115,Level 5 Musculoskeletal Procedures,1192859.0,1
+Paris,5463,Level 3 Neurostimulator and Related Procedures,472196.0,2
+Paris,8011,Comprehensive Observation Services,399520.0,3
+Powell,5115,Level 5 Musculoskeletal Procedures,3676937.0,1
+Powell,5213,Level 3 Electrophysiologic Procedures,1496139.0,2
+Powell,5193,Level 3 Endovascular Procedures,1132455.0,3
+Pulaski,8011,Comprehensive Observation Services,134828.0,1
+Pulaski,5491,Level 1 Intraocular Procedures,77929.0,2
+Pulaski,5113,Level 3 Musculoskeletal Procedures,45803.0,3
+Rogersville,8011,Comprehensive Observation Services,55518.0,1
+Rogersville,5431,Level 1 Nerve Procedures,15431.0,2
+Savannah,5491,Level 1 Intraocular Procedures,162561.0,1
+Savannah,8011,Comprehensive Observation Services,98522.0,2
+Savannah,5361,Level 1 Laparoscopy and Related Services,36554.0,3
+Sevierville,8011,Comprehensive Observation Services,306975.0,1
+Sevierville,5361,Level 1 Laparoscopy and Related Services,94867.0,2
+Sevierville,5491,Level 1 Intraocular Procedures,58500.0,3
+Shelbyville,8011,Comprehensive Observation Services,167092.0,1
+Shelbyville,5114,Level 4 Musculoskeletal Procedures,69792.0,2
+Shelbyville,5183,Level 3 Vascular Procedures,32056.0,3
+Smithville,5491,Level 1 Intraocular Procedures,165330.0,1
+Smithville,8011,Comprehensive Observation Services,82839.0,2
+Smyrna,5115,Level 5 Musculoskeletal Procedures,510555.0,1
+Smyrna,8011,Comprehensive Observation Services,289758.0,2
+Smyrna,5114,Level 4 Musculoskeletal Procedures,251942.0,3
+Sparta,5114,Level 4 Musculoskeletal Procedures,127644.0,1
+Sparta,5115,Level 5 Musculoskeletal Procedures,122484.0,2
+Sparta,8011,Comprehensive Observation Services,106471.0,3
+Springfield,8011,Comprehensive Observation Services,541692.0,1
+Springfield,5361,Level 1 Laparoscopy and Related Services,138428.0,2
+Springfield,5114,Level 4 Musculoskeletal Procedures,102270.0,3
+Sweetwater,8011,Comprehensive Observation Services,212183.0,1
+Sweetwater,5114,Level 4 Musculoskeletal Procedures,82519.0,2
+Sweetwater,5361,Level 1 Laparoscopy and Related Services,53292.0,3
+Tazewell,8011,Comprehensive Observation Services,172838.0,1
+Tazewell,5361,Level 1 Laparoscopy and Related Services,60225.0,2
+Tazewell,5302,Level 2 Upper GI Procedures,21485.0,3
+Tullahoma,5114,Level 4 Musculoskeletal Procedures,400099.0,1
+Tullahoma,8011,Comprehensive Observation Services,317346.0,2
+Tullahoma,5193,Level 3 Endovascular Procedures,219890.0,3
+Union City,8011,Comprehensive Observation Services,284610.0,1
+Union City,5191,Level 1 Endovascular Procedures,174089.0,2
+Union City,5222,Level 2 Pacemaker and Similar Procedures,140929.0,3
+Waynesboro,8011,Comprehensive Observation Services,69438.0,1
+Winchester,5491,Level 1 Intraocular Procedures,282904.0,1
+Winchester,8011,Comprehensive Observation Services,276448.0,2
+Winchester,5361,Level 1 Laparoscopy and Related Services,156292.0,3
+Woodbury,8011,Comprehensive Observation Services,22544.0,1
