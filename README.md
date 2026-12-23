@@ -17,15 +17,15 @@ Where is Medicare outpatient hospital spending concentrated in Tennessee, and ho
 
 ## Key findings
 
-1. **Spending is highly concentrated at the procedure level.** The top 5 APC codes account for ~$190M of the ~$430M estimated total Medicare outpatient payment (~44%). Level 5 Musculoskeletal Procedures alone account for ~$62.5M (14.5%), followed by Comprehensive Observation Services (~$39.4M, 9.2%).
+1. **Spending is highly concentrated at the procedure level.** The top 5 APC codes account for ≈$190M of the ≈$430M estimated total Medicare outpatient payment (≈44%). Level 5 Musculoskeletal Procedures alone account for ≈$62.5M (14.5%), followed by Comprehensive Observation Services (≈$39.4M, 9.2%).
 
-2. **Spending is also concentrated at the hospital level.** The top 5 of 84 hospitals account for ~$148M (~34% of total estimated payments). Vanderbilt University Medical Center is the largest single provider (~$39.3M, 9.1%).
+2. **Spending is also concentrated at the hospital level.** The top 5 of 84 hospitals account for ≈$148M (≈34% of total estimated payments). Vanderbilt University Medical Center is the largest single provider (≈$39.3M, 9.1%).
 
-3. **Medicare pays a small fraction of submitted charges.** Across all 2,724 provider-APC rows, estimated total submitted charges are ~$3.36B vs. ~$430M in estimated Medicare payments — about 12.8 cents paid per dollar billed.
+3. **Medicare pays a small fraction of submitted charges.** Across all 2,724 provider-APC rows, estimated total submitted charges are ≈$3.36B vs. ≈$430M in estimated Medicare payments — about 12.8 cents paid per dollar billed.
 
-4. **Metropolitan hospitals dominate both volume and payment intensity.** 43 metropolitan hospitals account for ~$383M (~89%) of estimated payments, with an average payment per service of ~$4,437 — about 2.3× the rural average (~$1,918). Micropolitan hospitals sit in between (~$2,998).
+4. **Metropolitan hospitals dominate both volume and payment intensity.** 43 metropolitan hospitals account for ≈$383M (≈89%) of estimated payments, with an average payment per service of ≈$4,437 — about 2.3× the rural average (≈$1,918). Micropolitan hospitals sit in between (≈$2,998).
 
-5. **Outlier-service use is concentrated in a few procedure codes.** The top outlier-share APCs are Level 4 Extraocular/Plastic Eye Procedures (~18.8% of services flagged as outliers) and Level 5 ENT Procedures (~18.6%).
+5. **Outlier-service use is concentrated in a few procedure codes.** The top outlier-share APCs are Level 4 Extraocular/Plastic Eye Procedures (≈18.8% of services flagged as outliers) and Level 5 ENT Procedures (≈18.6%).
 
 ## Figures
 
