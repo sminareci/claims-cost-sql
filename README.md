@@ -1,5 +1,15 @@
 # Medicare Outpatient Hospital Spending in Tennessee — 2020 SQL Analysis
 
+## Executive summary 
+
+**Bottom line:** Tennessee's 2020 Medicare outpatient spending is highly concentrated — a handful of procedures and a handful of hospitals account for most of it, and metro hospitals are paid far more per service than rural ones.
+
+- **Question:** Where does Medicare outpatient hospital spending go in Tennessee, and how does payment intensity differ across procedures, hospitals, and rural/urban location?
+- **What we did:** Aggregated 2,724 hospital-by-procedure records from the public CMS outpatient file into procedure-level and hospital-level totals, then compared metropolitan, micropolitan, and rural hospitals.
+- **What we found:** The top 5 of 65 procedure codes account for about 44% of estimated outpatient payments (≈$190M of ≈$430M), and the top 5 of 84 hospitals for about 34%. Medicare pays roughly 13 cents per dollar of submitted charges. Metropolitan hospitals account for ≈89% of estimated payments and average ≈2.3× the payment per service of rural hospitals.
+- **What it means:** Cost-management and contracting attention can focus on a small set of high-volume procedures and large metro systems. The rural gap likely reflects service mix and volume as much as unit price.
+- **Confidence and caveats:** Descriptive analysis of FFS Medicare only, one state, one year; totals are estimated as average payment × services. Not causal.
+
 ## Business question
 Where is Medicare outpatient hospital spending concentrated in Tennessee, and how does payment intensity vary across procedure types, hospitals, and rural/urban geography?
 
